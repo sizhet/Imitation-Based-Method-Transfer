@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use or build upon this research, please cite it using the following metadata."
+title: "Imitation-Based Method Transfer (IBMT): From Bio-Inspired Imitation to Hierarchical Method Transfer and Growing Method Intelligence"
+type: software
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+  - name: GPT-Obot
+version: "0.1.0"
+license: Apache-2.0
+repository-code: "https://github.com/sizhet/Imitation-Based-Method-Transfer"
+abstract: >-
+  Imitation-Based Method Transfer (IBMT) is a specification-first,
+  digital-first research framework for investigating how imitation can
+  develop into hierarchical method transfer and growing method intelligence.
+  It introduces Subject-SOS method representation, method clusters, four
+  role-specific differential trees, and a fixed-operation transfer kernel.
+  It explores independent Structural Intelligence (SI) and large language
+  model (LLM) candidate generation, evidence-governed validation, residual
+  localization, and structural relay. Its long-term hypothesis is that
+  validated transfer experiences may yield reusable operators that improve
+  method-learning ability itself. Version 0.1.0 presents research documents,
+  engineering specifications, bounded illustrative experiments, and a roadmap
+  toward a minimal executable learning loop; it does not claim an integrated
+  runtime or demonstrated general intelligence growth.
+keywords:
+  - Structural Intelligence
+  - imitation-based method transfer
+  - method learning
+  - Subject-SOS
+  - hierarchical method transfer
+  - differential trees
+  - heterogeneous SI-LLM intelligence
+  - residual localization
+  - structural relay
+  - growing method intelligence
+  - digital-first method learning
+  - collective learning
+# Release metadata: add date-released (YYYY-MM-DD) and doi after confirmation.
+# GPT-Obot is the project's AI collaboration attribution, not a human identity.
+# Confirm author metadata against the target archive's authorship policy.
