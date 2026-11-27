@@ -240,4 +240,11 @@ See [CITATION.cff](CITATION.cff), [Zenodo metadata](.zenodo.json), [CHANGELOG](C
 
 ---
 
+## 📚 DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 **Start with imitation. Relax constraints deliberately. Validate every transfer. Preserve the residual. Qualify the next operator.**
