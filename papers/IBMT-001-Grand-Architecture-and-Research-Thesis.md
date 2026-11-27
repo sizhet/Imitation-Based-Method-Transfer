@@ -127,13 +127,13 @@ $$M_1=(S_1,A_1,O,B_1), \qquad M_2=(S_2,A_2,O,B_2).$$
 
 For a declared tree $T$, define the directional structural relation
 
-$$R_T(x,y)=\operatorname{Same}(x,y)\lor\operatorname{Sibling}_T(x,y)\lor\operatorname{Descendant}_T(y,x).$$
+$$R_T(x,y)=\mathrm{Same}(x,y)\lor\mathrm{Sibling}_T(x,y)\lor\mathrm{Descendant}_T(y,x).$$
 
 The descendant clause means that the target is a descendant of the source, not the reverse. Sibling means distinct nodes with a shared immediate parent. Same denotes canonical identity in the MVP; additional semantic equivalence requires an explicit contract. Missing or unresolved nodes do not pass by default.
 
 A candidate qualifies for structural admission when
 
-$$\operatorname{Admit}_{SI}(M_1,M_2)=\operatorname{SameOp}(O_1,O_2)\land R_{T_S}(S_1,S_2)\land R_{T_A}(A_1,A_2)\land R_{T_B}(B_1,B_2).$$
+$$\mathrm{Admit}_{SI}(M_1,M_2)=\mathrm{SameOp}(O_1,O_2)\land R_{T_S}(S_1,S_2)\land R_{T_A}(A_1,A_2)\land R_{T_B}(B_1,B_2).$$
 
 The source and candidate must also satisfy the schema, task constraints, and applicable cluster policy. The all-identical case represents imitation or exact reuse; at least one changed field is required to count a candidate as a nontrivial transfer.
 

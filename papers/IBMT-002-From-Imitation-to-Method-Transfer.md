@@ -70,7 +70,7 @@ The basic transition from imitation to method transfer occurs when one or more f
 
 For a declared differential tree T, define the directional relation
 
-$$R_T(x,y)=[x=y]\lor\operatorname{Sibling}_T(x,y)\lor\operatorname{Descendant}_T(y,x).$$
+$$R_T(x,y)=[x=y]\lor\mathrm{Sibling}_T(x,y)\lor\mathrm{Descendant}_T(y,x).$$
 
 The source is x and the target is y. Sibling means sharing an immediate parent; descendant means a proper descendant. The root, depth, and interpretation of each tree must be declared. Same-node identity is evaluated at the selected representation granularity.
 
