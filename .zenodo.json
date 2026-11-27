@@ -1,0 +1,28 @@
+{
+  "title": "Imitation-Based Method Transfer (IBMT): From Bio-Inspired Imitation to Hierarchical Method Transfer and Growing Method Intelligence",
+  "description": "<p>Imitation-Based Method Transfer (IBMT) is a specification-first, digital-first research framework for investigating how imitation can develop into hierarchical method transfer and growing method intelligence. It introduces Subject-SOS method representation, method clusters, four role-specific differential trees, and a fixed-operation transfer kernel. It explores independent Structural Intelligence (SI) and large language model (LLM) candidate generation, evidence-governed validation, residual localization, and structural relay. Its long-term hypothesis is that validated transfer experiences may yield reusable operators that improve method-learning ability itself. Version 0.1.0 presents research documents, engineering specifications, bounded illustrative experiments, and a roadmap toward a minimal executable learning loop; it does not claim an integrated runtime or demonstrated general intelligence growth.</p><p>Research Project No. 100. The release is specification-first and includes research papers, engineering specifications, bottom-up examples, extensions, and research governance documents. The digital-first hypothesis and the growth of method-learning ability remain open research questions.</p><p>AI research collaboration: GPT-Obot. Human author: Sizhe Tan.</p>",
+  "creators": [
+    {
+      "name": "Tan, Sizhe"
+    }
+  ],
+  "upload_type": "software",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Structural Intelligence",
+    "imitation-based method transfer",
+    "method learning",
+    "Subject-SOS",
+    "hierarchical method transfer",
+    "differential trees",
+    "heterogeneous SI-LLM intelligence",
+    "residual localization",
+    "structural relay",
+    "growing method intelligence",
+    "digital-first method learning",
+    "collective learning"
+  ]
+}
