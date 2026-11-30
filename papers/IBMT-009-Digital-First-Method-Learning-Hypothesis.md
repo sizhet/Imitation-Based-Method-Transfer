@@ -293,4 +293,4 @@ Digital-first is therefore a disciplined order of investigation: establish closu
 - [Testable hypotheses](../research/TESTABLE-HYPOTHESES.md)
 - [Open residuals and relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-*Release note: This document is a research proposal. Examples and experimental protocols are illustrative and unexecuted. Relative links refer to the planned repository structure. No DOI registration or empirical validation is asserted.*
+*Release note: This document is a research proposal. Examples and experimental protocols are illustrative and unexecuted. Relative links refer to the repository structure. No DOI registration or empirical validation is asserted.*

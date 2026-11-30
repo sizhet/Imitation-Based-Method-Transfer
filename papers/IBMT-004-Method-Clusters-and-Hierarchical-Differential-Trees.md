@@ -305,4 +305,4 @@ The first IBMT kernel can therefore remain small: four logical projections, a fi
 -   [EX-002 --- Binary Search Method Transfer Lab](../examples/EX-002-Binary-Search-Method-Transfer-Lab.md)
 -   [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-*Companion links follow the planned v0.1.0 repository structure; some targets and figures are pending creation.*
+*Companion links follow the v0.1.0 repository structure; some targets and figures are pending creation.*

@@ -9,7 +9,7 @@
 
 IBMT investigates whether imitation, controlled relaxation of equivalence constraints, independent validation, and structural relay can support growing method intelligence. This document records what remains unknown rather than treating the proposed architecture as an accomplished capability.
 
-Read alongside [Claims and Evidence](CLAIMS-AND-EVIDENCE.md) and [Testable Hypotheses](TESTABLE-HYPOTHESES.md). Those documents distinguish claims from evidence and specify experimental tests. This register identifies unresolved design choices and research questions. The planned [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md) will track concrete residual instances and handoffs; a question is not itself an observed residual.
+Read alongside [Claims and Evidence](CLAIMS-AND-EVIDENCE.md) and [Testable Hypotheses](TESTABLE-HYPOTHESES.md). Those documents distinguish claims from evidence and specify experimental tests. This register identifies unresolved design choices and research questions. [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md) will track concrete residual instances and handoffs; a question is not itself an observed residual.
 
 The initial scope remains fixed-operation, bounded, digital-first transfer. Extensions are optional research branches, not prerequisites for implementing the six core specifications.
 
@@ -207,7 +207,7 @@ A narrative alone is insufficient for replay. References, task contracts, budget
 
 Analogy, case-based reasoning, imitation learning, program synthesis, transfer learning, and meta-learning offer relevant precedents. Similar terminology neither establishes equivalence nor novelty.
 
-**Investigation:** conduct a systematic related-work review and compare mechanisms, assumptions, and empirical baselines. The planned [Baselines and Related Work](BASELINES-AND-RELATED-WORK.md) should distinguish conceptual comparisons from measured ones. Avoid priority claims until supported.
+**Investigation:** conduct a systematic related-work review and compare mechanisms, assumptions, and empirical baselines. [Baselines and Related Work](BASELINES-AND-RELATED-WORK.md) should distinguish conceptual comparisons from measured ones. Avoid priority claims until supported.
 
 ## 12. Dependency and priority map
 

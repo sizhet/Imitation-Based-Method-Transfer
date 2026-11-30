@@ -257,6 +257,6 @@ The registry is initially maintained by human and AI collaboration. Automated re
 
 Contributors may select a claim, reproduce its bounded evidence, challenge its assumptions, propose a narrower formulation, or design a stronger comparative experiment. A useful relay can be a counterexample or a simpler existing method, not only an architectural extension.
 
-Prioritize C-001–008 for the integrated MVP; C-009 for the subsequent operator-learning experiment; and C-010–014 as separately scoped extensions. See the planned [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md) and [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md).
+Prioritize C-001–008 for the integrated MVP; C-009 for the subsequent operator-learning experiment; and C-010–014 as separately scoped extensions. See [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md) and [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md).
 
 > Make every structural claim addressable, every evidence boundary explicit, and every revision traceable. A growing intelligence architecture must also be able to revise its own scientific claims.

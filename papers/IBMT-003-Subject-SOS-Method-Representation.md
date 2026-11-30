@@ -323,4 +323,4 @@ The immediate objective is representation conformance and a small digital transf
 - Specification: [SPEC-001 — Subject-SOS Method Schema](../specs/SPEC-001-Subject-SOS-Method-Schema.md)
 - Research: [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 
-*Repository links refer to the planned v0.1.0 structure; some companion assets may not yet exist during drafting.*
+*Repository links refer to the v0.1.0 structure; some companion assets may not yet exist during drafting.*

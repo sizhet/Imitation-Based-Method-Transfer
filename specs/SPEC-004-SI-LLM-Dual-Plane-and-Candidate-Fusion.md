@@ -559,7 +559,7 @@ The embedded exchange schema has been checked against Draft 2020-12, its illustr
 - [EXT-002 — Perspective Lifecycle and On-Demand LLM](../extensions/EXT-002-Perspective-Lifecycle-and-On-Demand-LLM.md)
 - [EXT-004 — Method Transfer Scoring and Decision Depth](../extensions/EXT-004-Method-Transfer-Scoring-and-Decision-Depth.md)
 
-Relative links identify the planned repository layout; downstream assets must be checked before release.
+Relative links identify the repository layout; downstream assets must be checked before release.
 
 ## 20. Closing principle
 

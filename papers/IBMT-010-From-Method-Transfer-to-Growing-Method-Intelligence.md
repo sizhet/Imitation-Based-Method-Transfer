@@ -300,7 +300,7 @@ Related research includes analogical reasoning, case-based reasoning, imitation 
 
 ## 20. Reading map and collective learning invitation
 
-The ten papers form a progression from thesis to representation, organization, algorithm, hybrid discovery, structural growth, closure, strategy and synthesis. The following repository-relative references are part of the planned publication structure; their existence and conformance should be checked before release.
+The ten papers form a progression from thesis to representation, organization, algorithm, hybrid discovery, structural growth, closure, strategy and synthesis. The following repository-relative references are part of the publication structure; their existence and conformance should be checked before release.
 
 - [Grand architecture and thesis](IBMT-001-Grand-Architecture-and-Research-Thesis.md)
 - [From imitation to method transfer](IBMT-002-From-Imitation-to-Method-Transfer.md)

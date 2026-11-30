@@ -356,4 +356,4 @@ Whether this transition can be achieved efficiently, reliably, and across increa
 
 ---
 
-*Research status: This document specifies a proposed architecture and experimental program. Examples are illustrative; no empirical performance results or registered DOI are asserted. Relative links refer to the planned IBMT repository structure. CCC and MDT interfaces in this paper are local engineering proposals, subject to reconciliation with their upstream SI specifications.*
+*Research status: This document specifies a proposed architecture and experimental program. Examples are illustrative; no empirical performance results or registered DOI are asserted. Relative links refer to the IBMT repository structure. CCC and MDT interfaces in this paper are local engineering proposals, subject to reconciliation with their upstream SI specifications.*
