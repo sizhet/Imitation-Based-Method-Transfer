@@ -196,5 +196,5 @@ The long-term objective is to learn reusable mechanisms for discovering, generat
 - [SPEC-005 — Evidence contract](../specs/SPEC-005-Execution-Validation-and-Evidence-Contract.md)
 - [SPEC-006 — Structural relay](../specs/SPEC-006-Transfer-Residual-and-Structural-Relay.md)
 - [EX-002 — Binary search lab](../examples/EX-002-Binary-Search-Method-Transfer-Lab.md)
-- [Relay entry point](../relay/README.md) (planned)
+- [Relay entry point](../relay/README.md)
 

@@ -4,7 +4,7 @@
 *From Bio-Inspired Imitation to Hierarchical Method Transfer and Growing Method Intelligence*  
 **Research Project No. 100 · v0.1.0 (pre-release)**  
 **Authors:** Sizhe Tan & GPT-Obot · **Initiated:** 2026-11-26  
-**Planned license:** Apache-2.0; DOI and release date pending.
+**License:** Apache-2.0; DOI and release date pending.
 
 [README](README.md) · [Start here](START-HERE.md) · [Contents](CONTENTS.md) · [Open residuals](research/OPEN-RESIDUALS-AND-RELAY.md)
 
@@ -95,7 +95,7 @@ relay/
     └── figures/        # optional reviewed illustrations
 ```
 
-Use a provisional identifier until maintainers allocate a stable one. Avoid collisions with the nine proposed packages. Do not create empty directories merely to match the template. Keep generated data small, or provide a reproducible generator and integrity checks. The planned relay directory index will record accepted packages; this invitation does not establish that any package is already accepted.
+Use a provisional identifier until maintainers allocate a stable one. Avoid collisions with the nine proposed packages. Do not create empty directories merely to match the template. Keep generated data small, or provide a reproducible generator and integrity checks. The relay directory index will record accepted packages; this invitation does not establish that any package is already accepted.
 
 ## 8. A lightweight submission manifest
 
@@ -146,7 +146,7 @@ For growth claims, compare an original library, an expanded library, and the sam
 
 Human–AI collaboration is welcome. Contributors should disclose material AI assistance, model identity when known, generated code or data, and human review. Preserve relevant prompts or traces when feasible and lawful, with sensitive information removed. Never treat an AI explanation as independent empirical evidence simply because it is fluent.
 
-Credit prior work, contributors, reused code and data. Distinguish original observations from reproduced results and literature-derived claims. Confirm rights and compatible licenses before submitting material. The planned project license is Apache-2.0; the final LICENSE and repository policies govern actual distribution. No new contributor agreement is established by this document.
+Credit prior work, contributors, reused code and data. Distinguish original observations from reproduced results and literature-derived claims. Confirm rights and compatible licenses before submitting material. The project license is Apache-2.0; the final LICENSE and repository policies govern actual distribution. No new contributor agreement is established by this document.
 
 Avoid private data, credentials, confidential prompts and unauthorized third-party materials. Execute untrusted generated code in an isolated environment with bounded resources. Robotics and physical-world studies require independent grounding, safety review and appropriate authorization; symbolic feasibility is not permission to actuate hardware.
 
@@ -167,7 +167,7 @@ Follow [SPEC-006](specs/SPEC-006-Transfer-Residual-and-Structural-Relay.md) for 
 
 ## 12. How to begin and submit
 
-The planned repository is <https://github.com/sizhet/Imitation-Based-Method-Transfer>. Once its contribution channels are available, use a focused issue or pull request if enabled, or share a self-contained relay package with the maintainers through an announced channel. No active issue tracker, submission service or review turnaround is promised here.
+The repository is <https://github.com/sizhet/Imitation-Based-Method-Transfer>. Once its contribution channels are available, use a focused issue or pull request if enabled, or share a self-contained relay package with the maintainers through an announced channel. No active issue tracker, submission service or review turnaround is promised here.
 
 Before starting a large implementation, describe the residual, intended scope and validation plan. Small counterexamples and documentation corrections can be submitted directly when channels permit. Avoid duplicating an existing effort without checking its scope; independent replication is encouraged when explicitly identified.
 

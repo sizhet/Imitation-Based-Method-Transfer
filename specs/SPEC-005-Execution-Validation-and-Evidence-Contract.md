@@ -359,8 +359,8 @@ Explicit leftovers include standalone schemas for plans, observations, residuals
 - [IBMT-008 — Method Learning Closure and Domain Boundaries](../papers/IBMT-008-Method-Learning-Closure-and-Domain-Boundaries.md)
 - [IBMT-009 — Digital-First Method Learning Hypothesis](../papers/IBMT-009-Digital-First-Method-Learning-Hypothesis.md)
 - [IBMT-007 — Growing Transfer Intelligence](../papers/IBMT-007-Growing-Transfer-Intelligence-CCC-and-MDT.md)
-- [SPEC-006 — Transfer Residual and Structural Relay](SPEC-006-Transfer-Residual-and-Structural-Relay.md) (planned)
-- [EX-002 — Binary Search Method Transfer Lab](../examples/EX-002-Binary-Search-Method-Transfer-Lab.md) (planned)
+- [SPEC-006 — Transfer Residual and Structural Relay](SPEC-006-Transfer-Residual-and-Structural-Relay.md)
+- [EX-002 — Binary Search Method Transfer Lab](../examples/EX-002-Binary-Search-Method-Transfer-Lab.md)
 
 > Generate proposals freely within declared constraints, validate them independently, preserve the scope of every conclusion, and learn from the difference between what was proposed and what was observed.
 

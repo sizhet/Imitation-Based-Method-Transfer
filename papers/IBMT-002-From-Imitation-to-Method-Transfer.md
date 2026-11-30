@@ -100,7 +100,7 @@ These levels describe an engineering progression, not an asserted evolutionary s
 
 ![From imitation to advanced method transfer](../figures/Fig-002-From-Imitation-to-Advanced-Method-Transfer.png)
 
-*Figure 2 (planned). Controlled relaxation expands the proposal space while validation remains mandatory at every level.*
+*Figure 2. Controlled relaxation expands the proposal space while validation remains mandatory at every level.*
 
 ## 7. A worked bio-inspired example
 

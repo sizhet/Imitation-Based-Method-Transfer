@@ -322,7 +322,7 @@ The next step is conformance before runtime, followed by a small executable expe
 
 - Previous: [IBMT-004 — Method Clusters and Hierarchical Differential Trees](IBMT-004-Method-Clusters-and-Hierarchical-Differential-Trees.md)
 - Next: [IBMT-006 — Heterogeneous SI–LLM Dual-Plane Method Transfer](IBMT-006-Heterogeneous-SI-LLM-Dual-Plane-Method-Transfer.md)
-- Normative contract (planned): [SPEC-003 — Hierarchical Transfer Kernel](../specs/SPEC-003-Hierarchical-Transfer-Kernel.md)
+- Normative contract: [SPEC-003 — Hierarchical Transfer Kernel](../specs/SPEC-003-Hierarchical-Transfer-Kernel.md)
 - Validation: [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 - Strategic context: [IBMT-009 — Digital-First Method Learning Hypothesis](IBMT-009-Digital-First-Method-Learning-Hypothesis.md)
 

@@ -50,7 +50,7 @@ IBMT prioritizes executable digital domains, including search, software transfor
 
 ## 3. Research assets
 
-The planned v0.1.0 release inventory includes:
+The v0.1.0 release inventory includes:
 
 | Asset | Count | Role |
 |---|---:|---|

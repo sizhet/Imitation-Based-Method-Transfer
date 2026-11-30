@@ -8,22 +8,22 @@ Research Project No. 100 · v0.1.0 · Sizhe Tan & GPT-Obot
 
 This index defines the intended semantic content, placement and release obligations of the ten architecture figures. Figures are explanatory assets, not normative specifications or independent evidence. The six [engineering specifications](CONTENTS.md) govern implementation; [CLAIMS-AND-EVIDENCE](research/CLAIMS-AND-EVIDENCE.md) governs evidence attribution. If an illustration disagrees with a specification, correct the illustration rather than changing the contract to fit it.
 
-All ten entries are planned canonical repository paths. Generated artwork is draft material pending semantic review, filename normalization, compression and release approval. No entry is certified release-ready by this index.
+All ten entries are canonical repository paths. 
 
 ## 2. Figure inventory
 
 | ID | Canonical asset | Primary paper | Status |
 |---|---|---|---|
-| Fig-001 | [Grand architecture](figures/Fig-001-IBMT-Grand-Architecture.png) | [IBMT-001](papers/IBMT-001-Grand-Architecture-and-Research-Thesis.md) | Draft / review required |
-| Fig-002 | [From imitation to advanced method transfer](figures/Fig-002-From-Imitation-to-Advanced-Method-Transfer.png) | [IBMT-002](papers/IBMT-002-From-Imitation-to-Method-Transfer.md) | Draft / review required |
-| Fig-003 | [Subject-SOS method representation](figures/Fig-003-Subject-SOS-Method-Representation.png) | [IBMT-003](papers/IBMT-003-Subject-SOS-Method-Representation.md) | Draft / review required |
-| Fig-004 | [Method clusters and four differential trees](figures/Fig-004-Method-Clusters-and-Four-Differential-Trees.png) | [IBMT-004](papers/IBMT-004-Method-Clusters-and-Hierarchical-Differential-Trees.md) | Draft / review required |
-| Fig-005 | [Hierarchical method transfer MVP](figures/Fig-005-Hierarchical-Method-Transfer-MVP.png) | [IBMT-005](papers/IBMT-005-Hierarchical-Method-Transfer-MVP-Algorithm.md) | Draft / review required |
-| Fig-006 | [SI–LLM dual-plane method transfer](figures/Fig-006-SI-LLM-Dual-Plane-Method-Transfer.png) | [IBMT-006](papers/IBMT-006-Heterogeneous-SI-LLM-Dual-Plane-Method-Transfer.md) | Draft / review required |
-| Fig-007 | [Perspective lifecycle and growing intelligence](figures/Fig-007-Perspective-Lifecycle-and-Growing-Intelligence.png) | [IBMT-007](papers/IBMT-007-Growing-Transfer-Intelligence-CCC-and-MDT.md) | Draft / review required |
-| Fig-008 | [Method-learning closure and domain plugins](figures/Fig-008-Method-Learning-Closure-and-Domain-Plugins.png) | [IBMT-008](papers/IBMT-008-Method-Learning-Closure-and-Domain-Boundaries.md) | Draft / review required |
-| Fig-009 | [Digital-first method-learning roadmap](figures/Fig-009-Digital-First-Method-Learning-Roadmap.png) | [IBMT-009](papers/IBMT-009-Digital-First-Method-Learning-Hypothesis.md) | Draft / review required |
-| Fig-010 | [From method transfer to intelligence evolution](figures/Fig-010-From-Method-Transfer-to-Intelligence-Evolution.png) | [IBMT-010](papers/IBMT-010-From-Method-Transfer-to-Growing-Method-Intelligence.md) | Draft / review required |
+| Fig-001 | [Grand architecture](figures/Fig-001-IBMT-Grand-Architecture.png) | [IBMT-001](papers/IBMT-001-Grand-Architecture-and-Research-Thesis.md) | Included |
+| Fig-002 | [From imitation to advanced method transfer](figures/Fig-002-From-Imitation-to-Advanced-Method-Transfer.png) | [IBMT-002](papers/IBMT-002-From-Imitation-to-Method-Transfer.md) | Included |
+| Fig-003 | [Subject-SOS method representation](figures/Fig-003-Subject-SOS-Method-Representation.png) | [IBMT-003](papers/IBMT-003-Subject-SOS-Method-Representation.md) | Included |
+| Fig-004 | [Method clusters and four differential trees](figures/Fig-004-Method-Clusters-and-Four-Differential-Trees.png) | [IBMT-004](papers/IBMT-004-Method-Clusters-and-Hierarchical-Differential-Trees.md) | Included |
+| Fig-005 | [Hierarchical method transfer MVP](figures/Fig-005-Hierarchical-Method-Transfer-MVP.png) | [IBMT-005](papers/IBMT-005-Hierarchical-Method-Transfer-MVP-Algorithm.md) | Included |
+| Fig-006 | [SI–LLM dual-plane method transfer](figures/Fig-006-SI-LLM-Dual-Plane-Method-Transfer.png) | [IBMT-006](papers/IBMT-006-Heterogeneous-SI-LLM-Dual-Plane-Method-Transfer.md) | Included |
+| Fig-007 | [Perspective lifecycle and growing intelligence](figures/Fig-007-Perspective-Lifecycle-and-Growing-Intelligence.png) | [IBMT-007](papers/IBMT-007-Growing-Transfer-Intelligence-CCC-and-MDT.md) | Included |
+| Fig-008 | [Method-learning closure and domain plugins](figures/Fig-008-Method-Learning-Closure-and-Domain-Plugins.png) | [IBMT-008](papers/IBMT-008-Method-Learning-Closure-and-Domain-Boundaries.md) | Included |
+| Fig-009 | [Digital-first method-learning roadmap](figures/Fig-009-Digital-First-Method-Learning-Roadmap.png) | [IBMT-009](papers/IBMT-009-Digital-First-Method-Learning-Hypothesis.md) | Included |
+| Fig-010 | [From method transfer to intelligence evolution](figures/Fig-010-From-Method-Transfer-to-Intelligence-Evolution.png) | [IBMT-010](papers/IBMT-010-From-Method-Transfer-to-Growing-Method-Intelligence.md) | Included |
 
 ## 3. Figure descriptions and insertion guide
 
@@ -41,7 +41,7 @@ The insertion anchors below refer to existing numbered paper headings. Insert af
 Suggested Markdown (after approval):
 
 ```markdown
-![Fig-001: Grand architecture](../figures/Fig-001-IBMT-Grand-Architecture.png)
+![Fig-001: Grand architecture](figures/Fig-001-IBMT-Grand-Architecture.png)
 
 *Fig-001. Show the native method record, fixed-operation SI kernel, optional independent LLM plane, common admission, execution, independent validation and reviewed relay. Separate the first MVP from later operator qualification. Conceptual architecture; see the associated specifications and evidence register for validation status.*
 ```
@@ -58,7 +58,7 @@ Suggested Markdown (after approval):
 Suggested Markdown (after approval):
 
 ```markdown
-![Fig-002: From imitation to advanced method transfer](../figures/Fig-002-From-Imitation-to-Advanced-Method-Transfer.png)
+![Fig-002: From imitation to advanced method transfer](figures/Fig-002-From-Imitation-to-Advanced-Method-Transfer.png)
 
 *Fig-002. Show exact imitation as all-SAME, basic transfer as at least one non-SAME relation with fixed O, and advanced transfer as a deferred extension. Validation applies at every level. Conceptual architecture; see the associated specifications and evidence register for validation status.*
 ```
@@ -75,7 +75,7 @@ Suggested Markdown (after approval):
 Suggested Markdown (after approval):
 
 ```markdown
-![Fig-003: Subject-SOS method representation](../figures/Fig-003-Subject-SOS-Method-Representation.png)
+![Fig-003: Subject-SOS method representation](figures/Fig-003-Subject-SOS-Method-Representation.png)
 
 *Fig-003. Show M=(S,A,O,B), with S as subject and A and B as input and output states. O is mandatory; at least one of S/A/B must be constrained. Complete records require all four resolved bindings. Conceptual architecture; see the associated specifications and evidence register for validation status.*
 ```
@@ -92,7 +92,7 @@ Suggested Markdown (after approval):
 Suggested Markdown (after approval):
 
 ```markdown
-![Fig-004: Method clusters and four differential trees](../figures/Fig-004-Method-Clusters-and-Four-Differential-Trees.png)
+![Fig-004: Method clusters and four differential trees](figures/Fig-004-Method-Clusters-and-Four-Differential-Trees.png)
 
 *Fig-004. Show a pinned cluster of native records and four reference projections T_S, T_A, T_O, T_B. Illustrate SAME, distinct siblings sharing an immediate parent, and target descendant of source. Conceptual architecture; see the associated specifications and evidence register for validation status.*
 ```
@@ -109,7 +109,7 @@ Suggested Markdown (after approval):
 Suggested Markdown (after approval):
 
 ```markdown
-![Fig-005: Hierarchical method transfer MVP](../figures/Fig-005-Hierarchical-Method-Transfer-MVP.png)
+![Fig-005: Hierarchical method transfer MVP](figures/Fig-005-Hierarchical-Method-Transfer-MVP.png)
 
 *Fig-005. Show pinned inputs, bounded enumeration, fixed O, three directional relations and joint gate, deduplication, diagnostics, execution and independent validation. Conceptual architecture; see the associated specifications and evidence register for validation status.*
 ```
@@ -126,7 +126,7 @@ Suggested Markdown (after approval):
 Suggested Markdown (after approval):
 
 ```markdown
-![Fig-006: SI–LLM dual-plane method transfer](../figures/Fig-006-SI-LLM-Dual-Plane-Method-Transfer.png)
+![Fig-006: SI–LLM dual-plane method transfer](figures/Fig-006-SI-LLM-Dual-Plane-Method-Transfer.png)
 
 *Fig-006. Show independent SI and LLM generation under a common task contract, separate contextual evaluator, shared semantic keys, retained implementation variants and independent oracle. Conceptual architecture; see the associated specifications and evidence register for validation status.*
 ```
@@ -143,7 +143,7 @@ Suggested Markdown (after approval):
 Suggested Markdown (after approval):
 
 ```markdown
-![Fig-007: Perspective lifecycle and growing intelligence](../figures/Fig-007-Perspective-Lifecycle-and-Growing-Intelligence.png)
+![Fig-007: Perspective lifecycle and growing intelligence](figures/Fig-007-Perspective-Lifecycle-and-Growing-Intelligence.png)
 
 *Fig-007. Show persistent, on-demand and emerging perspectives; repeated residuals trigger candidate structures; cost, held-out reuse, qualification and approval govern promotion. Conceptual architecture; see the associated specifications and evidence register for validation status.*
 ```
@@ -160,7 +160,7 @@ Suggested Markdown (after approval):
 Suggested Markdown (after approval):
 
 ```markdown
-![Fig-008: Method-learning closure and domain plugins](../figures/Fig-008-Method-Learning-Closure-and-Domain-Plugins.png)
+![Fig-008: Method-learning closure and domain plugins](figures/Fig-008-Method-Learning-Closure-and-Domain-Plugins.png)
 
 *Fig-008. Show common proposal kernel and domain-specific execution, oracle, resource and safety contracts; show evidence and residual relay into a new episode. Conceptual architecture; see the associated specifications and evidence register for validation status.*
 ```
@@ -177,7 +177,7 @@ Suggested Markdown (after approval):
 Suggested Markdown (after approval):
 
 ```markdown
-![Fig-009: Digital-first method-learning roadmap](../figures/Fig-009-Digital-First-Method-Learning-Roadmap.png)
+![Fig-009: Digital-first method-learning roadmap](figures/Fig-009-Digital-First-Method-Learning-Roadmap.png)
 
 *Fig-009. Show phases 0–5 and G0–G5, with G2 as first complete MVP target; digital search, coding and finite reasoning as initial labs. Conceptual architecture; see the associated specifications and evidence register for validation status.*
 ```
@@ -194,7 +194,7 @@ Suggested Markdown (after approval):
 Suggested Markdown (after approval):
 
 ```markdown
-![Fig-010: From method transfer to intelligence evolution](../figures/Fig-010-From-Method-Transfer-to-Intelligence-Evolution.png)
+![Fig-010: From method transfer to intelligence evolution](figures/Fig-010-From-Method-Transfer-to-Intelligence-Evolution.png)
 
 *Fig-010. Show validated episodes, recurring residuals, candidate CCC/MDT and operators, independent qualification, versioned integration and held-out evaluation of learning ability. Conceptual architecture; see the associated specifications and evidence register for validation status.*
 ```

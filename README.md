@@ -5,9 +5,9 @@
 **Research Project No. 100 · v0.1.0 (pre-release)**  
 **Authors:** Sizhe Tan & GPT-Obot  
 **Initiated:** 2026-11-26  
-**Planned license:** Apache-2.0  
+**License:** Apache-2.0  
 **Status:** Specification-first research program; integrated runtime and controlled evaluation pending.  
-**Repository:** [Imitation-Based-Method-Transfer](https://github.com/sizhet/Imitation-Based-Method-Transfer) (planned repository location). DOI pending.
+**Repository:** [Imitation-Based-Method-Transfer](https://github.com/sizhet/Imitation-Based-Method-Transfer).
 
 [Start here](START-HERE.md) · [Contents](CONTENTS.md) · [Glossary](GLOSSARY.md) · [MVP roadmap](research/MVP-VALIDATION-ROADMAP.md) · [Relay invitation](RELAY-INVITATION.md)
 
@@ -157,8 +157,6 @@ See [MVP validation roadmap](research/MVP-VALIDATION-ROADMAP.md) and [implementa
 
 ## 11. Repository reading map
 
-The following is the intended v0.1.0 repository layout. Links to planned support files become usable when those files are installed in their designated directories.
-
 ### Core papers
 
 - [IBMT 001 Grand Architecture and Research Thesis](papers/IBMT-001-Grand-Architecture-and-Research-Thesis.md)
@@ -210,7 +208,7 @@ The following is the intended v0.1.0 repository layout. Links to planned support
 
 ### Architecture figures
 
-See [FIGURE-INDEX](FIGURE-INDEX.md) for intended placement and captions. The ten planned figures cover the grand architecture, imitation progression, Subject-SOS, four trees, MVP, dual planes, perspective lifecycle, plugins, digital-first roadmap and intelligence evolution. Figures are explanatory drafts; normative specifications take precedence. Before release, reconcile figure labels, formulas, operation examples and roadmap stages with the specifications, and check image size and legibility.
+See [FIGURE-INDEX](FIGURE-INDEX.md) for intended placement and captions. The ten figures cover the grand architecture, imitation progression, Subject-SOS, four trees, MVP, dual planes, perspective lifecycle, plugins, digital-first roadmap and intelligence evolution. Figures are explanatory drafts; normative specifications take precedence. Before release, reconcile figure labels, formulas, operation examples and roadmap stages with the specifications, and check image size and legibility.
 
 ## 12. Evidence and scientific boundaries
 

@@ -266,4 +266,4 @@ IBMT begins with imitation and constrained transfer. Its longer-term ambition is
 - [Evidence contract](../specs/SPEC-005-Execution-Validation-and-Evidence-Contract.md)
 - [Residual and relay specification](../specs/SPEC-006-Transfer-Residual-and-Structural-Relay.md)
 - [Binary search lab](../examples/EX-002-Binary-Search-Method-Transfer-Lab.md)
-- [MVP validation roadmap (planned)](MVP-VALIDATION-ROADMAP.md)
+- [MVP validation roadmap](MVP-VALIDATION-ROADMAP.md)

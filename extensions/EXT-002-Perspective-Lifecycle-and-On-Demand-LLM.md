@@ -203,8 +203,6 @@ Open problems include automated perspective discovery, cost prediction, causal a
 
 The first implementation can use a small persistent registry, a task-local question interface, an append-only evidence log and a human-reviewed promotion queue. No dynamic tree construction is required initially. SPEC-003 remains fixed-operation and uses only its pinned organization snapshot. A newly promoted perspective becomes available in a subsequent explicitly versioned run, never midway through a frozen run.
 
-Planned integration checks include: task scope mismatch; missing evidence; duplicate episode; conflicting episode; correlated provenance; unresolved LLM output; exposure isolation; unchanged candidate identity; fixed-operation preservation; budget exhaustion; held-out failure; cost uncertainty; approval requirement; snapshot pinning; regression failure; retirement; rollback; and provenance replay. The ten fixture assertions cover only a subset of these obligations.
-
 ## 15. Testable hypotheses and relay
 
 - H-P1: bounded on-demand evaluation reduces unnecessary persistent organization relative to broad pre-materialization at comparable validated coverage.
@@ -225,7 +223,7 @@ This extension connects IBMT to On-Demand Servo, AQSI, Mountain-Echo Search, Mul
 - [SPEC-005 — Execution and Evidence](../specs/SPEC-005-Execution-Validation-and-Evidence-Contract.md)
 - [SPEC-006 — Residual and Structural Relay](../specs/SPEC-006-Transfer-Residual-and-Structural-Relay.md)
 - [EX-006 — Comparative Lab](../examples/EX-006-SI-LLM-Dual-Plane-Comparative-Lab.md)
-- Planned figure: `../figures/Fig-007-Perspective-Lifecycle-and-Growing-Intelligence.png`
+- Figure: `../figures/Fig-007-Perspective-Lifecycle-and-Growing-Intelligence.png`
 - Next extension: [EXT-003 — Multi-Plane Organizational Method Transfer](EXT-003-Multi-Plane-Organizational-Method-Transfer.md)
 
 > A perspective should become persistent because its qualified reuse justifies organization, not merely because it can be imagined. On-demand intelligence explores; evidence governs; structural relay consolidates.

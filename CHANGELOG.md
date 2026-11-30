@@ -24,7 +24,7 @@ All notable changes to the research architecture, specifications, evidence, and 
 - G2: complete a digital method-learning loop with independent validation, residual localization, versioned relay, and a second episode using the reviewed revision.
 - Defer live SI–LLM comparisons, learned organization planes, operator qualification, and advanced transfer until the corresponding prerequisites are satisfied.
 
-## [0.1.0] — Initial research release (planned)
+## [0.1.0] — Initial research release
 
 - **Research initiation:** 2026-11-26
 - **Release date:** pending confirmation
@@ -100,7 +100,7 @@ These extensions are research proposals and bounded illustrations, not mandatory
 
 - Root README, START-HERE, CONTENTS, GLOSSARY, FIGURE-INDEX, FUTURE-DIRECTIONS and RELAY-INVITATION.
 - Ten architecture figure designs and their insertion guidance, subject to the outstanding artwork correction queue.
-- Planned implementation and relay entry documents, citation metadata, release notes and ResearchGate dissemination assets. Confirm actual inclusion at release.
+- Implementation and relay entry documents, citation metadata, release notes and ResearchGate dissemination assets. Confirm actual inclusion at release.
 
 ### Clarified — Semantic and evidence boundaries
 

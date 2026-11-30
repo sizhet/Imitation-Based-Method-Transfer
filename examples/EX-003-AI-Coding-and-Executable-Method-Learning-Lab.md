@@ -257,4 +257,4 @@ Further work includes a versioned plugin, machine-readable fixtures, a sandboxed
 
 The useful distinction is between generating a program that works, discovering where a method can be transferred, and learning a reusable mechanism that improves future discovery. AI Coding makes the first two unusually testable in a digital environment. The third remains an empirical research objective. A small, evidence-governed loop is preferable to a broad claim of autonomous method intelligence without a measurable baseline.
 
-Next: [EX-004 — Formal Reasoning and Proof Method Transfer Lab](EX-004-Formal-Reasoning-and-Proof-Method-Transfer-Lab.md) (planned).
+Next: [EX-004 — Formal Reasoning and Proof Method Transfer Lab](EX-004-Formal-Reasoning-and-Proof-Method-Transfer-Lab.md).

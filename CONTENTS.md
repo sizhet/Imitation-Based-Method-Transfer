@@ -7,7 +7,7 @@ Research Project No. 100 · v0.1.0 · Sizhe Tan & GPT-Obot
 
 ## 1. How to use this map
 
-This inventory describes the intended repository layout, not a claim that every planned asset has been released. Start with [README](README.md) for the thesis or [START-HERE](START-HERE.md) for role-specific reading routes. The six specifications govern implementation semantics; examples illustrate bounded behavior; extensions propose research beyond the first MVP. In a conflict, consult the pinned specification and its evidence boundaries rather than an illustrative figure.
+This inventory describes the intended repository layout. Start with [README](README.md) for the thesis or [START-HERE](START-HERE.md) for role-specific reading routes. The six specifications govern implementation semantics; examples illustrate bounded behavior; extensions propose research beyond the first MVP. In a conflict, consult the pinned specification and its evidence boundaries rather than an illustrative figure.
 
 | Directory | Count | Responsibility |
 |---|---:|---|
@@ -81,7 +81,7 @@ The 34 core text assets are drafted. Ten figure concepts have been generated; fi
 
 ## 7. Architecture figures
 
-These are intended repository filenames. Figures are illustrative, not normative or empirical evidence. Review against SPEC-001–006 before release; see the planned [FIGURE-INDEX](FIGURE-INDEX.md).
+These are intended repository filenames. Figures are illustrative, not normative or empirical evidence. Review against SPEC-001–006 before release; see [FIGURE-INDEX](FIGURE-INDEX.md).
 
 | Figure | Primary reading companion |
 |---|---|
@@ -102,22 +102,22 @@ These are intended repository filenames. Figures are illustrative, not normative
 
 | Asset | Status / purpose |
 |---|---|
-| [README.md](README.md) | Drafted — project overview |
-| [START-HERE.md](START-HERE.md) | Drafted — reading routes |
+| [README.md](README.md) | Included — project overview |
+| [START-HERE.md](START-HERE.md) | Included — reading routes |
 | [CONTENTS.md](CONTENTS.md) | This inventory |
-| [GLOSSARY.md](GLOSSARY.md) | Planned — terminology |
-| [FIGURE-INDEX.md](FIGURE-INDEX.md) | Planned — figure placement and correction tracking |
-| [FUTURE-DIRECTIONS.md](FUTURE-DIRECTIONS.md) | Planned — research outlook |
-| [RELAY-INVITATION.md](RELAY-INVITATION.md) | Planned — contribution entry |
-| [CHANGELOG.md](CHANGELOG.md) | Planned — release history |
-| [LICENSE](LICENSE) | Planned — Apache-2.0 |
-| [CITATION.cff](CITATION.cff) | Planned — citation metadata |
-| [.zenodo.json](.zenodo.json) | Planned — archival metadata |
-| [implementation/README.md](implementation/README.md) | Planned — implementation entry; no runtime claimed |
-| [relay/README.md](relay/README.md) | Planned — modular relay entry |
-| [GitHub-Release-Notes-v0.1.0.md](GitHub-Release-Notes-v0.1.0.md) | Planned — release description |
-| [ResearchGate-Description.txt](ResearchGate-Description.txt) | Planned — research summary |
-| [IBMT-v0.1.0-ResearchGate-Overview.pdf](IBMT-v0.1.0-ResearchGate-Overview.pdf) | Planned — overview PDF |
+| [GLOSSARY.md](GLOSSARY.md) | Included - terminology |
+| [FIGURE-INDEX.md](FIGURE-INDEX.md) | Included - figure placement and correction tracking |
+| [FUTURE-DIRECTIONS.md](FUTURE-DIRECTIONS.md) | Included - research outlook |
+| [RELAY-INVITATION.md](RELAY-INVITATION.md) | Included - contribution entry |
+| [CHANGELOG.md](CHANGELOG.md) | Included - release history |
+| [LICENSE](LICENSE) | Included - Apache-2.0 |
+| [CITATION.cff](CITATION.cff) | Included - citation metadata |
+| [.zenodo.json](.zenodo.json) | Included - archival metadata |
+| [implementation/README.md](implementation/README.md) | Included - implementation entry; no runtime claimed |
+| [relay/README.md](relay/README.md) | Included - modular relay entry |
+| [GitHub-Release-Notes-v0.1.0.md](GitHub-Release-Notes-v0.1.0.md) | Included - release description |
+| [ResearchGate-Description.txt](ResearchGate-Description.txt) | Included - research summary |
+| [IBMT-v0.1.0-ResearchGate-Overview.pdf](IBMT-v0.1.0-ResearchGate-Overview.pdf) | Included - overview PDF |
 
 ## 9. Dependency and implementation map
 

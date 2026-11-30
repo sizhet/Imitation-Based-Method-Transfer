@@ -20,7 +20,7 @@ The method-learning loop connects candidate generation, execution, independent v
 
 A central strategic hypothesis is that method learning need not wait for comprehensive understanding of the physical world. Initial breakthroughs may emerge in controllable, executable, and verifiable digital environments, including algorithmic problem solving, AI coding, and formal reasoning. Domain plugins provide a proposed route toward broader applications, including robotics, without conflating symbolic feasibility with physical validation or safety.
 
-The v0.1.0 research package comprises ten core papers, six engineering specifications, six bottom-up examples, five research extensions, seven research governance documents, and ten planned architecture illustrations. Bounded executable fixtures explore first-match binary search, stable identity-based deduplication, finite Horn reasoning, and synthetic candidate-fusion scenarios. Bio-inspired jumping and robotic grasping examples are abstract models, not physical experiments. These materials establish preliminary research and specification foundations; they do not demonstrate an integrated runtime, live SI–LLM superiority, autonomous operator discovery, or general intelligence growth.
+The v0.1.0 research package comprises ten core papers, six engineering specifications, six bottom-up examples, five research extensions, seven research governance documents, and ten architecture illustrations. Bounded executable fixtures explore first-match binary search, stable identity-based deduplication, finite Horn reasoning, and synthetic candidate-fusion scenarios. Bio-inspired jumping and robotic grasping examples are abstract models, not physical experiments. These materials establish preliminary research and specification foundations; they do not demonstrate an integrated runtime, live SI–LLM superiority, autonomous operator discovery, or general intelligence growth.
 
 The first engineering objective is a minimal reproducible digital method-learning closure, beginning with structural conformance and a fixed-operation transfer kernel. Subsequent research will examine comparative discovery, heterogeneous intelligence, learned organization, operator qualification, and domain extensibility under explicit evidence and resource constraints.
 
@@ -32,7 +32,7 @@ The long-term objective is not merely to accumulate more methods, but to develop
 
 Keywords: Structural Intelligence; Imitation-Based Method Transfer; Method Learning; Subject-SOS; Hierarchical Method Transfer; Differential Trees; Heterogeneous SI–LLM Intelligence; Residual Localization; Structural Relay; Growing Method Intelligence; Digital-First Method Learning; Collective Learning.
 
-Repository (planned): https://github.com/sizhet/Imitation-Based-Method-Transfer
+Repository: https://github.com/sizhet/Imitation-Based-Method-Transfer
 
 License: Apache-2.0
 

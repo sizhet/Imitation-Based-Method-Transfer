@@ -266,6 +266,6 @@ Digital-first research can establish a disciplined experimental foundation. Embo
 - [SPEC-005 — Execution Validation and Evidence Contract](../specs/SPEC-005-Execution-Validation-and-Evidence-Contract.md)
 - [SPEC-006 — Transfer Residual and Structural Relay](../specs/SPEC-006-Transfer-Residual-and-Structural-Relay.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
-- Planned figure: `../figures/Fig-009-Digital-First-Method-Learning-Roadmap.png`
+- Figure: `../figures/Fig-009-Digital-First-Method-Learning-Roadmap.png`
 
-**Status:** exploratory extension. No physical experiment, physics simulation, real LLM comparison, autonomous grounding discovery, or held-out operator qualification is claimed. Repository links refer to the planned IBMT layout.
+**Status:** exploratory extension. No physical experiment, physics simulation, real LLM comparison, autonomous grounding discovery, or held-out operator qualification is claimed. Repository links refer to the IBMT layout.

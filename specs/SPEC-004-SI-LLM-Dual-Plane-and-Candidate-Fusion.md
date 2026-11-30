@@ -20,8 +20,8 @@ A conformant implementation is not necessarily an effective method learner. Effe
 - [SPEC-001](SPEC-001-Subject-SOS-Method-Schema.md): canonical method records, reference identity and missingness.
 - [SPEC-002](SPEC-002-Method-Cluster-and-Differential-Tree-Schema.md): organizational snapshots and relation witnesses.
 - [SPEC-003](SPEC-003-Hierarchical-Transfer-Kernel.md): common task, fixed operation, finite domains, deterministic SI output.
-- [SPEC-005](SPEC-005-Execution-Validation-and-Evidence-Contract.md): independent execution and evidence (planned).
-- [SPEC-006](SPEC-006-Transfer-Residual-and-Structural-Relay.md): residual and relay lifecycle (planned).
+- [SPEC-005](SPEC-005-Execution-Validation-and-Evidence-Contract.md): independent execution and evidence.
+- [SPEC-006](SPEC-006-Transfer-Residual-and-Structural-Relay.md): residual and relay lifecycle.
 
 The SI result MUST remain immutable after publication. A hybrid adapter MUST NOT relabel a kernel FAIL or UNRESOLVED as a kernel PASS. A separate hybrid admission decision is permitted. All candidates require independent validation. Organizational updates MUST occur in a new snapshot, never during the comparison that motivated the update.
 

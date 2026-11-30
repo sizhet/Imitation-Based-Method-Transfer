@@ -293,4 +293,4 @@ The proposed contribution is a research path from imitation through controlled o
 - [SPEC-005 — Execution, Validation and Evidence Contract](../specs/SPEC-005-Execution-Validation-and-Evidence-Contract.md)
 - [EX-002 — Binary Search Lab](../examples/EX-002-Binary-Search-Method-Transfer-Lab.md)
 - [EX-006 — Dual-Plane Comparative Lab](../examples/EX-006-SI-LLM-Dual-Plane-Comparative-Lab.md)
-- [EXT-002 — Perspective Lifecycle and On-Demand LLM](EXT-002-Perspective-Lifecycle-and-On-Demand-LLM.md) (planned)
+- [EXT-002 — Perspective Lifecycle and On-Demand LLM](EXT-002-Perspective-Lifecycle-and-On-Demand-LLM.md)

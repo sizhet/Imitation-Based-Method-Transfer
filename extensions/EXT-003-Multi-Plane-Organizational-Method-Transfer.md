@@ -42,7 +42,7 @@ The second path is already meaningful. Multi-plane engineering should not requir
 
 ![Method transfer architecture](../figures/Fig-001-IBMT-Grand-Architecture.png)
 
-The planned figure is an architectural reference, not an experimental result.
+The figure is an architectural reference, not an experimental result.
 
 ## 4. Mountain-Echo Search as horizontal method discovery
 
@@ -286,4 +286,4 @@ The long-term objective is not to accumulate as many planes as possible, but to 
 - [SPEC-004 — SI–LLM Dual Plane and Candidate Fusion](../specs/SPEC-004-SI-LLM-Dual-Plane-and-Candidate-Fusion.md)
 - [SPEC-006 — Transfer Residual and Structural Relay](../specs/SPEC-006-Transfer-Residual-and-Structural-Relay.md)
 - [EX-006 — Comparative Lab](../examples/EX-006-SI-LLM-Dual-Plane-Comparative-Lab.md)
-- [EXT-004 — Method Transfer Scoring and Decision Depth](EXT-004-Method-Transfer-Scoring-and-Decision-Depth.md) (planned)
+- [EXT-004 — Method Transfer Scoring and Decision Depth](EXT-004-Method-Transfer-Scoring-and-Decision-Depth.md)

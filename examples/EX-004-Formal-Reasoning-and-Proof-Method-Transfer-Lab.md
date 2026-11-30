@@ -226,6 +226,6 @@ Reusing a standard grounding adapter is ordinary method reuse. Discovering an un
   F17   Held-out operator qualification           Pending
   F18   Atomic structural relay and rollback      Pending
 
-The next engineering step is to wrap this micro-lab in the domain-plugin contract, freeze budgets and evidence envelopes, and validate the translation independently. Only then should the candidate operator be considered for qualification. See [SPEC-006](../specs/SPEC-006-Transfer-Residual-and-Structural-Relay.md) and the planned [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md). The next example, [EX-005](EX-005-Robotic-Grasping-and-Action-Transfer.md), explores the additional execution and observation boundaries of embodied tasks.
+The next engineering step is to wrap this micro-lab in the domain-plugin contract, freeze budgets and evidence envelopes, and validate the translation independently. Only then should the candidate operator be considered for qualification. See [SPEC-006](../specs/SPEC-006-Transfer-Residual-and-Structural-Relay.md) and the [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md). The next example, [EX-005](EX-005-Robotic-Grasping-and-Action-Transfer.md), explores the additional execution and observation boundaries of embodied tasks.
 
 > Preserve the inference contract, transfer the representation, verify the proof, and learn from the residual without confusing a valid proof with a learned proof method.
