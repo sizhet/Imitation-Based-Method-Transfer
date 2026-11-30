@@ -67,8 +67,6 @@ The target bindings may refer to known field nodes that do not yet occur togethe
 <figcaption aria-hidden="true">Hierarchical method transfer MVP</figcaption>
 </figure>
 
-*Figure 5. Illustration of fixed-operation transfer, independent relation checks, AND aggregation, and proposal admission.*
-
 ## 5. Relation calculus
 
 For a source node x and target node y in a pinned tree T, define:

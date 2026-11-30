@@ -100,8 +100,6 @@ These levels describe an engineering progression, not an asserted evolutionary s
 
 ![From imitation to advanced method transfer](../figures/Fig-002-From-Imitation-to-Advanced-Method-Transfer.png)
 
-*Figure 2. Controlled relaxation expands the proposal space while validation remains mandatory at every level.*
-
 ## 7. A worked bio-inspired example
 
 Suppose a stored source method describes an adult cat C1 jumping from a dry floor onto a stable low chair. A candidate describes adult cat C2 jumping from the same floor onto a stable low stool. Assume the subject nodes are siblings, the initial-state node is unchanged, and the target-state nodes are siblings in the declared platform perspective. The canonical operation is Jump.

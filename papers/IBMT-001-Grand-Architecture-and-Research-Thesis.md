@@ -62,8 +62,6 @@ L1 is a special case of L2 under identity or explicitly authorized strong equiva
 
 ![IBMT grand architecture](../figures/Fig-001-IBMT-Grand-Architecture.png)
 
-*Figure 1. Architecture: bio-inspired abstraction, fixed-operation kernel, heterogeneous proposal generation, validation, and structural growth.*
-
 ```mermaid
 flowchart TD
     A[Bio-inspired imitation] --> B[Subject-SOS method knowledge]

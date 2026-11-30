@@ -88,8 +88,6 @@ A negative closure occurs when a candidate is falsified under a declared contrac
 
 ![Method learning closure and domain plugins](../figures/Fig-008-Method-Learning-Closure-and-Domain-Plugins.png)
 
-*Figure 8. Proposed separation of a common method transfer kernel from domain-specific realization and validation machinery.*
-
 ```mermaid
 flowchart TD
     Q[Transfer task and contract] --> K[IBMT proposal kernel]

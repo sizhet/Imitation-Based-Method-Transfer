@@ -57,8 +57,6 @@ The arrow is a representation of a transition claim or intention. It is not, by 
 
 ![Subject-SOS representation](../figures/Fig-003-Subject-SOS-Method-Representation.png)
 
-*Figure 3. Illustration of the canonical and partial Subject-SOS forms.*
-
 ## 3. From SOS to Subject-SOS
 
 The State–Operation–State (SOS) structure emphasizes transition retrieval. Adding an explicit Subject makes capability, authority, implementation, and perspective available as independent localization dimensions.
