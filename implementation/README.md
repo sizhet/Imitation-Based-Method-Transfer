@@ -51,7 +51,7 @@ The following is a suggested Python reference implementation layout. Only this R
 ```text
 implementation/
   README.md
-  pyproject.toml                 # planned
+  pyproject.toml                # planned
   src/ibmt/
     registry.py                 # canonical references and snapshots
     schema.py                   # input validation and completeness

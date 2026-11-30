@@ -67,7 +67,7 @@ The target bindings may refer to known field nodes that do not yet occur togethe
 <figcaption aria-hidden="true">Hierarchical method transfer MVP</figcaption>
 </figure>
 
-*Figure 5. Planned illustration of fixed-operation transfer, independent relation checks, AND aggregation, and proposal admission.*
+*Figure 5. Illustration of fixed-operation transfer, independent relation checks, AND aggregation, and proposal admission.*
 
 ## 5. Relation calculus
 

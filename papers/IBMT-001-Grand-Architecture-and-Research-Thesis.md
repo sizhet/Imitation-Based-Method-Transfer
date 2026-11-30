@@ -62,7 +62,7 @@ L1 is a special case of L2 under identity or explicitly authorized strong equiva
 
 ![IBMT grand architecture](../figures/Fig-001-IBMT-Grand-Architecture.png)
 
-*Figure 1. Planned architecture: bio-inspired abstraction, fixed-operation kernel, heterogeneous proposal generation, validation, and structural growth.*
+*Figure 1. Architecture: bio-inspired abstraction, fixed-operation kernel, heterogeneous proposal generation, validation, and structural growth.*
 
 ```mermaid
 flowchart TD
@@ -379,7 +379,7 @@ Safety and governance remain domain-dependent. Generated code should execute in 
 | [IBMT-009](IBMT-009-Digital-First-Method-Learning-Hypothesis.md) | Strategic hypothesis |
 | [IBMT-010](IBMT-010-From-Method-Transfer-to-Growing-Method-Intelligence.md) | Synthesis and relay |
 
-Implementation contracts are planned in `../specs/`; experimental designs in `../examples/`; extensions in `../extensions/`; and claim tracking and validation protocols in `../research/`. Links and figures in this initial paper refer to the agreed repository plan and may not yet exist during staged authoring.
+Implementation contracts are in `../specs/`; experimental designs in `../examples/`; extensions in `../extensions/`; and claim tracking and validation protocols in `../research/`. Links and figures in this initial paper refer to the agreed repository plan and may not yet exist during staged authoring.
 
 ## 20. Conclusion and relay invitation
 

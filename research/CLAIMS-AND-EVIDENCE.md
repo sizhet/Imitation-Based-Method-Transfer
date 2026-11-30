@@ -170,7 +170,7 @@ Candidate operators in the examples and extensions are authored hypotheses. Thei
 
 First establish schema and kernel conformance, then a complete digital execution and evidence loop. Next run real independent SI and LLM generation under the same task contract. Only after this should operator learning and perspective growth be evaluated. Advanced operation transformations, multi-plane search and embodied experiments remain incremental extensions.
 
-See [MVP-VALIDATION-ROADMAP](MVP-VALIDATION-ROADMAP.md), [TESTABLE-HYPOTHESES](TESTABLE-HYPOTHESES.md), [OPEN-QUESTIONS](OPEN-QUESTIONS.md), [BASELINES-AND-RELATED-WORK](BASELINES-AND-RELATED-WORK.md), [STRUCTURAL-CLAIMS-REGISTRY](STRUCTURAL-CLAIMS-REGISTRY.md) and [OPEN-RESIDUALS-AND-RELAY](OPEN-RESIDUALS-AND-RELAY.md). These companion paths are planned repository links; their availability must be checked before release.
+See [MVP-VALIDATION-ROADMAP](MVP-VALIDATION-ROADMAP.md), [TESTABLE-HYPOTHESES](TESTABLE-HYPOTHESES.md), [OPEN-QUESTIONS](OPEN-QUESTIONS.md), [BASELINES-AND-RELATED-WORK](BASELINES-AND-RELATED-WORK.md), [STRUCTURAL-CLAIMS-REGISTRY](STRUCTURAL-CLAIMS-REGISTRY.md) and [OPEN-RESIDUALS-AND-RELAY](OPEN-RESIDUALS-AND-RELAY.md). 
 
 ## 14. Release statement
 

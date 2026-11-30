@@ -41,8 +41,6 @@ These levels are analytical distinctions rather than a mandatory biological sequ
 
 ![From method transfer to intelligence evolution](../figures/Fig-010-From-Method-Transfer-to-Intelligence-Evolution.png)
 
-*Figure 10. Proposed architecture. The figure is a planned repository asset; its path does not imply that it has already been produced.*
-
 ```mermaid
 flowchart TD
     Q[Transfer task and constraints] --> S[Subject-SOS representation]
@@ -330,5 +328,3 @@ The decisive research transition is from learning methods to learning validated 
 As Research Project No. 100, IBMT marks a research milestone and an invitation to collective learning. Its value should ultimately be judged by reproducible implementations, useful counterexamples, independently validated transfers and evidence of improved discovery on tasks not previously encountered.
 
 ---
-
-**Publication note:** This manuscript is a v0.1.0 research proposal. No DOI assignment, release date, completed implementation or empirical result is asserted. Planned references, figure assets and specification interfaces require repository-level verification before release.

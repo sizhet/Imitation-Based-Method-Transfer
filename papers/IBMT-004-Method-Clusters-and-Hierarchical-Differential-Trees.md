@@ -70,7 +70,7 @@ The native plane stores the Subject-SOS records, operation contracts, provenance
 
 ![Method clusters and four differential trees](../figures/Fig-004-Method-Clusters-and-Four-Differential-Trees.png)
 
-*Figure 4. Planned illustration of native method records, cluster membership, and four independent organizational projections.*
+*Figure 4. Illustration of native method records, cluster membership, and four independent organizational projections.*
 
 For a cluster C and a declared perspective P, define four projections:
 

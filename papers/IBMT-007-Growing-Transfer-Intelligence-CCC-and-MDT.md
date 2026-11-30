@@ -339,8 +339,8 @@ A successful local digital experiment would establish evidence for a scoped mech
 - [IBMT-006 — Heterogeneous SI–LLM Dual-Plane Method Transfer](IBMT-006-Heterogeneous-SI-LLM-Dual-Plane-Method-Transfer.md): heterogeneous discovery and perspective lifecycle.
 - [IBMT-008 — Method Learning Closure and Domain Boundaries](IBMT-008-Method-Learning-Closure-and-Domain-Boundaries.md): closure requirements.
 - [IBMT-009 — Digital-First Method Learning Hypothesis](IBMT-009-Digital-First-Method-Learning-Hypothesis.md): experimental environment and strategy.
-- [SPEC-006 — Transfer Residual and Structural Relay](../specs/SPEC-006-Transfer-Residual-and-Structural-Relay.md): planned operational contract.
-- [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md): planned evaluation governance.
+- [SPEC-006 — Transfer Residual and Structural Relay](../specs/SPEC-006-Transfer-Residual-and-Structural-Relay.md): operational contract.
+- [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md): evaluation governance.
 
 The broader conceptual lineage includes MET, DGML-IFL, CEVI, CDE, Mountain-Echo Search, and Multi-Plane Organizational Intelligence. Connections to analogical reasoning, case-based reasoning, meta-learning, program synthesis, and learning to search deserve systematic comparative study. No priority or novelty claim is made here without that review.
 

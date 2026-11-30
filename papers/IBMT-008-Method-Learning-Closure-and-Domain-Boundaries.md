@@ -330,8 +330,8 @@ The strategic proposition is narrower: local method-learning progress may be pos
 - [IBMT-006 — Heterogeneous SI–LLM Dual-Plane Method Transfer](IBMT-006-Heterogeneous-SI-LLM-Dual-Plane-Method-Transfer.md): independent proposal pathways.
 - [IBMT-007 — Growing Transfer Intelligence](IBMT-007-Growing-Transfer-Intelligence-CCC-and-MDT.md): evidence-driven operator growth.
 - [IBMT-009 — Digital-First Method Learning Hypothesis](IBMT-009-Digital-First-Method-Learning-Hypothesis.md): strategic implications of closure readiness.
-- [SPEC-005 — Execution, Validation and Evidence Contract](../specs/SPEC-005-Execution-Validation-and-Evidence-Contract.md): planned normative interface.
-- [EX-002 — Binary Search Method Transfer Lab](../examples/EX-002-Binary-Search-Method-Transfer-Lab.md), [EX-003 — AI Coding Lab](../examples/EX-003-AI-Coding-and-Executable-Method-Learning-Lab.md), [EX-004 — Formal Reasoning Lab](../examples/EX-004-Formal-Reasoning-and-Proof-Method-Transfer-Lab.md), and [EX-005 — Robotic Grasping](../examples/EX-005-Robotic-Grasping-and-Action-Transfer.md): planned domain investigations.
+- [SPEC-005 — Execution, Validation and Evidence Contract](../specs/SPEC-005-Execution-Validation-and-Evidence-Contract.md): normative interface.
+- [EX-002 — Binary Search Method Transfer Lab](../examples/EX-002-Binary-Search-Method-Transfer-Lab.md), [EX-003 — AI Coding Lab](../examples/EX-003-AI-Coding-and-Executable-Method-Learning-Lab.md), [EX-004 — Formal Reasoning Lab](../examples/EX-004-Formal-Reasoning-and-Proof-Method-Transfer-Lab.md), and [EX-005 — Robotic Grasping](../examples/EX-005-Robotic-Grasping-and-Action-Transfer.md): domain investigations.
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md): experimental sequencing and acceptance criteria.
 
 Relative links follow the repository layout; some referenced assets may not yet exist. Related research areas include analogical reasoning, case-based reasoning, program synthesis, proof automation, robot learning, and meta-learning. A systematic literature comparison is deferred to the repository's related-work document; no novelty or performance superiority is asserted here.

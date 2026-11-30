@@ -519,4 +519,4 @@ Explicit leftovers: standalone machine-readable schemas for relay packages, CCC/
 
 The purpose of structural relay is not to maximize the number of changes. It is to make the next method-learning cycle more capable while retaining the ability to falsify, revise and retire the structures on which it depends.
 
-Further reading: [IBMT-010](../papers/IBMT-010-From-Method-Transfer-to-Growing-Method-Intelligence.md), [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md), [Open residuals and relay](../research/OPEN-RESIDUALS-AND-RELAY.md). Research documents and figure paths are planned repository references pending release integration.
+Further reading: [IBMT-010](../papers/IBMT-010-From-Method-Transfer-to-Growing-Method-Intelligence.md), [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md), [Open residuals and relay](../research/OPEN-RESIDUALS-AND-RELAY.md). 

@@ -316,5 +316,3 @@ The first engineering objective is a bounded digital experiment. The longer-term
 -   [EXT-002 --- Perspective Lifecycle](../extensions/EXT-002-Perspective-Lifecycle-and-On-Demand-LLM.md)
 -   [EXT-004 --- Scoring and Decision Depth](../extensions/EXT-004-Method-Transfer-Scoring-and-Decision-Depth.md)
 -   [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
-
-*Planned relative links and figures become available as the repository is assembled.*
