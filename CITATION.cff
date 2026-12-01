@@ -9,6 +9,7 @@ authors:
 version: "0.1.0"
 license: Apache-2.0
 date-released: 2026-11-30
+doi: 10.5281/zenodo.24703472
 repository-code: "https://github.com/sizhet/Imitation-Based-Method-Transfer"
 abstract: >-
   Imitation-Based Method Transfer (IBMT) is a specification-first,
@@ -37,5 +38,5 @@ keywords:
   - growing method intelligence
   - digital-first method learning
   - collective learning
-# Add date-released and doi after the actual release and DOI registration
+
 

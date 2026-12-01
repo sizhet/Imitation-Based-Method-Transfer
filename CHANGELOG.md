@@ -28,7 +28,7 @@ All notable changes to the research architecture, specifications, evidence, and 
 
 - **Research initiation:** 2026-11-26
 - **Release date:** pending confirmation
-- **DOI:** pending registration
+- **DOI:** 10.5281/zenodo.24703472
 - **Release type:** specification-first, digital-first, MVP-driven research release
 - **License:** Apache-2.0 (intended; verify the distributed LICENSE before release)
 - **Status:** initial research architecture and bounded fixtures; integrated runtime not yet implemented

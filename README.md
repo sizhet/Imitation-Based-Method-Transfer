@@ -236,6 +236,8 @@ Suggested citation (pre-release): Sizhe Tan & GPT-Obot. *IBMT — Imitation-Base
 
 See [CITATION.cff](CITATION.cff), [Zenodo metadata](.zenodo.json), [CHANGELOG](CHANGELOG.md) and [release notes](GitHub-Release-Notes-v0.1.0.md). Release date and DOI must be filled only after confirmation. The intended license is [Apache-2.0](LICENSE); verify that the license file is present before publication.
 
+DOI: 10.5281/zenodo.24703472
+
 ---
 
 ## 📚 DBM-SI Series Navigation

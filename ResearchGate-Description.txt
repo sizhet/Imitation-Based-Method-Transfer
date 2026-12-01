@@ -36,4 +36,6 @@ Repository: https://github.com/sizhet/Imitation-Based-Method-Transfer
 
 License: Apache-2.0
 
-DOI and publication date: pending formal release.
+DOI: 10.5281/zenodo.24703472
+``
+Publication Date: 2026-11-30
